@@ -1,0 +1,212 @@
+# =============================================================================
+# Google Cloud Workflows: Orquestrador em 3 Fases (Opção B + Idempotência por Arquivo)
+#   Fase 1 (`WORKER_MODE=prepare_run`):
+#     - Verifica `public.controle_arquivo_djen` contra os blobs do GCS (`gcs_generation`);
+#     - Cria/preserva as 4 tabelas `staging.*_<yyyymmdd>` sem índices/FKs;
+#     - Compila e publica o cache de filtros S1-S5 (diretos + Aho-Corasick) e `manifest.json` no GCS.
+#     - Se 100% dos arquivos já estiverem PUBLICADO e inalterados, marca `skip_run=true`
+#       e encerra o workflow sem disparar shards!
+#   Fase 2 (`WORKER_MODE=process_shard`):
+#     - Dimensiona os F shards conforme `arquivos_pendentes` (otimizado para retomadas!);
+#     - Cada shard pula arquivos já carregados, filtra em RAM e faz 4x COPY puro +
+#       registro em `controle_arquivo_djen` na mesma transação.
+#   Fase 3 (`WORKER_MODE=finalize_partition`):
+#     - Valida completude de 100% dos arquivos do escopo;
+#     - Cria índices em lote e faz ATTACH PARTITION atômico (dia novo ou reprocessamento
+#       completo) ou merge set-based incremental (tribunal isolado em dia já publicado).
+# =============================================================================
+
+main:
+  params: [input]
+  steps:
+    - inicializar_parametros:
+        assign:
+          - project_id: ${sys.get_env("GOOGLE_CLOUD_PROJECT_ID")}
+          - region: ${default(map.get(input, "region"), "southamerica-east1")}
+          - bucket_name: ${default(map.get(input, "bucket_name"), "diarios-dev")}
+          - ts_brt: ${time.format(sys.now() - 10800)}
+          - hoje_yyyymmdd: ${text.replace_all(text.substring(ts_brt, 0, 10), "-", "")}
+          - data_ref: ${default(map.get(input, "data_ref"), hoje_yyyymmdd)}
+          - tribunal: ${text.to_upper(default(map.get(input, "tribunal"), ""))}
+          - force_reprocess_bool: ${default(map.get(input, "force_reprocess"), false)}
+          - force_reprocess_str: ${if(force_reprocess_bool, "true", "false")}
+          - maintenance_work_mem: ${default(map.get(input, "maintenance_work_mem"), "128MB")}
+          - gcs_prefix: ${if(tribunal != "" and tribunal != "*", data_ref + "/" + tribunal + "/", data_ref + "/")}
+          - gcs_uri_alvo: ${if(tribunal != "" and tribunal != "*", "gs://" + bucket_name + "/" + data_ref + "/" + tribunal + "/*.json", "gs://" + bucket_name + "/" + data_ref + "/*/*.json")}
+          - cache_gcs_prefix: ${"gs://" + bucket_name + "/_cache/" + data_ref}
+          - manifest_object_path: ${"_cache/" + data_ref + "/manifest.json"}
+          - job_name: ${default(map.get(input, "job_name"), "job-radar-djen-pipeline")}
+          - arquivos_por_shard: ${int(default(map.get(input, "arquivos_por_shard"), 30))}
+          - max_tasks: ${int(default(map.get(input, "max_tasks"), 60))}
+          - max_filtros_por_particao: ${string(default(map.get(input, "max_filtros_por_particao"), 250000))}
+          - total_arquivos: 0
+          - page_token: ""
+          - execucao_shards_nome: ""
+          - task_count_calculado: 0
+
+    - listar_pagina_objetos_bucket:
+        call: googleapis.storage.v1.objects.list
+        args:
+          bucket: ${bucket_name}
+          prefix: ${gcs_prefix}
+          pageToken: ${page_token}
+          fields: "nextPageToken,items(name)"
+        result: resp_gcs
+
+    - processar_pagina:
+        assign:
+          - itens_gcs: ${default(map.get(resp_gcs, "items"), [])}
+          - total_arquivos: ${total_arquivos + len(itens_gcs)}
+          - next_page_token: ${default(map.get(resp_gcs, "nextPageToken"), "")}
+
+    - verificar_proxima_pagina:
+        switch:
+          - condition: ${next_page_token != ""}
+            assign:
+              - page_token: ${next_page_token}
+            next: listar_pagina_objetos_bucket
+
+    - verificar_se_ha_arquivos:
+        switch:
+          - condition: ${total_arquivos == 0}
+            return:
+              status: "SKIPPED"
+              motivo: "Nenhum arquivo .json encontrado para a estrutura yyyymmdd/tribunal/"
+              bucket: ${bucket_name}
+              data_ref: ${data_ref}
+              prefix: ${gcs_prefix}
+
+    - fase1_preparar_staging_e_indices:
+        call: googleapis.run.v1.namespaces.jobs.run
+        args:
+          name: ${"namespaces/" + project_id + "/jobs/" + job_name}
+          location: ${region}
+          body:
+            overrides:
+              taskCount: 1
+              containerOverrides:
+                - env:
+                    - name: "WORKER_MODE"
+                      value: "prepare_run"
+                    - name: "GCS_BUCKET_NAME"
+                      value: ${bucket_name}
+                    - name: "DJEN_DATA_REF"
+                      value: ${data_ref}
+                    - name: "DJEN_TRIBUNAL"
+                      value: ${tribunal}
+                    - name: "GCS_DJEN_URI"
+                      value: ${gcs_uri_alvo}
+                    - name: "MAX_FILTROS_POR_PARTICAO"
+                      value: ${max_filtros_por_particao}
+                    - name: "FORCE_REPROCESS"
+                      value: ${force_reprocess_str}
+        result: execucao_fase1
+
+    - ler_manifest_fase1:
+        call: http.get
+        args:
+          url: ${"https://storage.googleapis.com/storage/v1/b/" + bucket_name + "/o/" + text.url_encode(manifest_object_path) + "?alt=media"}
+          auth:
+            type: OAuth2
+        result: resp_manifest
+
+    - avaliar_idempotencia_fase1:
+        assign:
+          - manifest: ${resp_manifest.body}
+          - skip_run: ${default(map.get(manifest, "skip_run"), false)}
+          - arquivos_pendentes: ${int(default(map.get(manifest, "arquivos_pendentes"), total_arquivos))}
+
+    - verificar_short_circuit_idempotente:
+        switch:
+          - condition: ${skip_run}
+            return:
+              status: "SKIPPED_IDEMPOTENT"
+              motivo: ${default(map.get(manifest, "motivo"), "Todos os arquivos já publicados.")}
+              bucket: ${bucket_name}
+              data_ref: ${data_ref}
+              tribunal_filtro: ${if(tribunal != "", tribunal, "TODOS")}
+              arquivos_json_detectados: ${total_arquivos}
+              execucao_fase1: ${execucao_fase1.metadata.name}
+
+    - verificar_se_precisa_fase2:
+        switch:
+          - condition: ${arquivos_pendentes == 0}
+            next: fase3_finalizar_particao
+
+    - calcular_shards_dinamicos:
+        assign:
+          - shards_brutos: ${int((arquivos_pendentes + arquivos_por_shard - 1) / arquivos_por_shard)}
+          - task_count_calculado: ${if(shards_brutos > max_tasks, max_tasks, if(shards_brutos < 1, 1, shards_brutos))}
+
+    - fase2_executar_shards_copy_staging:
+        call: googleapis.run.v1.namespaces.jobs.run
+        args:
+          name: ${"namespaces/" + project_id + "/jobs/" + job_name}
+          location: ${region}
+          body:
+            overrides:
+              taskCount: ${task_count_calculado}
+              containerOverrides:
+                - env:
+                    - name: "WORKER_MODE"
+                      value: "process_shard"
+                    - name: "GCS_BUCKET_NAME"
+                      value: ${bucket_name}
+                    - name: "DJEN_DATA_REF"
+                      value: ${data_ref}
+                    - name: "DJEN_TRIBUNAL"
+                      value: ${tribunal}
+                    - name: "GCS_DJEN_URI"
+                      value: ${gcs_uri_alvo}
+                    - name: "INDEX_CACHE_GCS_PREFIX"
+                      value: ${cache_gcs_prefix}
+                    - name: "FORCE_REPROCESS"
+                      value: ${force_reprocess_str}
+        result: execucao_job
+
+    - registrar_execucao_fase2:
+        assign:
+          - execucao_shards_nome: ${execucao_job.metadata.name}
+
+    - fase3_finalizar_particao:
+        call: googleapis.run.v1.namespaces.jobs.run
+        args:
+          name: ${"namespaces/" + project_id + "/jobs/" + job_name}
+          location: ${region}
+          body:
+            overrides:
+              taskCount: 1
+              containerOverrides:
+                - env:
+                    - name: "WORKER_MODE"
+                      value: "finalize_partition"
+                    - name: "GCS_BUCKET_NAME"
+                      value: ${bucket_name}
+                    - name: "DJEN_DATA_REF"
+                      value: ${data_ref}
+                    - name: "DJEN_TRIBUNAL"
+                      value: ${tribunal}
+                    - name: "GCS_DJEN_URI"
+                      value: ${gcs_uri_alvo}
+                    - name: "INDEX_CACHE_GCS_PREFIX"
+                      value: ${cache_gcs_prefix}
+                    - name: "FORCE_REPROCESS"
+                      value: ${force_reprocess_str}
+                    - name: "PG_MAINTENANCE_WORK_MEM"
+                      value: ${maintenance_work_mem}
+        result: execucao_fase3
+
+    - retornar_resultado:
+        return:
+          status: "SUCCESS"
+          bucket: ${bucket_name}
+          data_ref: ${data_ref}
+          tribunal_filtro: ${if(tribunal != "", tribunal, "TODOS")}
+          force_reprocess: ${force_reprocess_bool}
+          arquivos_json_detectados: ${total_arquivos}
+          arquivos_pendentes_fase2: ${arquivos_pendentes}
+          shards_paralelos_disparados: ${task_count_calculado}
+          cache_indices_gcs: ${cache_gcs_prefix}
+          execucao_fase1: ${execucao_fase1.metadata.name}
+          execucao_fase2_shards: ${execucao_shards_nome}
+          execucao_fase3_finalize: ${execucao_fase3.metadata.name}

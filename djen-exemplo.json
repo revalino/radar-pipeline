@@ -1,0 +1,1017 @@
+{
+  "status": "success",
+  "message": "Sucesso",
+  "count": 100,
+  "items": [
+    {
+      "id": 780573615,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "Núcleo Permanente de Plantão",
+      "idOrgao": 60469,
+      "texto": "Poder Judiciário da União TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 1VCRTJAGCL 1ª Vara Criminal e do Tribunal do Júri de Águas Claras Número do processo: 0726304-55.2026.8.07.0020 Classe judicial: AUTO DE PRISÃO EM FLAGRANTE (280) AUTORIDADE POLICIAL: POLICIA CIVIL DO DISTRITO FEDERAL FLAGRANTEADO: LUIZ HENRIQUE CAETANO BARCELOS DECISÃO Trata-se de pedido de reconsideração deduzido pela defesa técnica de LUIZ HENRIQUE CAETANO BARCELOS (ID 297603037), em face da decisão interlocutória (ID 297598593) que indeferiu, por ora, a expedição de alvará de soltura em razão de o comprovante anteriormente juntado (ID 297599421) retratar mero agendamento de pagamento bancário. Em sua nova manifestação (ID 297603037), a defesa carreou aos autos o respectivo comprovante definitivo de quitação bancária (ID 297603038). Consoante se infere dos autos, o autuado foi preso em flagrante pela suposta prática do delito tipificado no artigo 306 da Lei nº 9.503/1997. Submetido à audiência de custódia perante o Núcleo Permanente de Audiências de Custódia – NAC em 08/11/2026 (ID 297596865), foi deferida a concessão de liberdade provisória com imposição de medidas cautelares diversas da prisão, dentre as quais o recolhimento de fiança arbitrada no valor correspondente a 1 (um) salário mínimo, além do comparecimento a todos os atos do processo e a proibição de mudança de endereço sem prévia comunicação do Juízo competente. Expedida a respectiva guia de depósito judicial sob o ID 297592140, a defesa inicialmente acostou aos autos comprovante de operação que indicava agendamento bancário, ensejando a decisão de ID 297598593. Ato contínuo, foram juntados o pedido de reconsideração (ID 297603037) e o novo comprovante de pagamento (ID 297603038). Os autos foram encaminhados à manifestação do Ministério Público (ID 297607480), sobrevindo o pronunciamento ministerial correlato (ID 297609848). É o relatório do essencial. Decido. A pretensão defensiva comporta imediato acolhimento. A liberdade provisória constitui garantia de envergadura constitucional, lastreada na presunção de não culpabilidade (artigo 5º, inciso LVII, da Constituição Federal), de modo que a privação cautelar da liberdade traduz medida excepcional, reservada exclusivamente às hipóteses de inequívoca demonstração dos requisitos autorizadores da segregação preventiva estabelecidos no artigo 312 do Código de Processo Penal. No caso em apreço, o próprio Juízo que presidiu o ato de custódia assentou fundamentadamente a ausência de periculum libertatis autorizador da prisão preventiva, destacando a primariedade do autuado, a ausência de violência ou grave ameaça contra a pessoa na conduta imputada, a suficiência da fixação de residência lícita e a suficiência de medidas cautelares alternativas para salvaguardar a aplicação da lei penal e a higidez da instrução criminal (ID 297596865). A única pendência que obstava a imediata restituição do status libertatis do autuado cingia-se à idoneidade formal da comprovação do pagamento da contracautela financeira arbitrada, porquanto a defesa havia exibido mero agendamento programado de transação bancária (ID 297599421), o que, nos termos da decisão de ID 297598593, impossibilitava atestar o efetivo ingresso do valor aos cofres judiciais. Ocorre que, sanando o vício apontado, a defesa trouxe ao feito o documento carreado sob o ID 297603038, o qual retrata a efetivação do pagamento da guia de fiança judicial (ID 297592140) no montante de 1 (um) salário mínimo, inexistindo dúvida quanto ao adimplemento integral e perfeito da obrigação imposta pelo juízo de custódia. Portanto, demonstrada a satisfação integral de todas as condições estabelecidas na ata de audiência de custódia (ID 297596865), impõe-se a expedição incontinenti da respectiva ordem liberatória. Ante o exposto, DEFIRO O PEDIDO formulado pela defesa (ID 297603037) e determino a IMEDIATA EXPEDIÇÃO DE ALVARÁ DE SOLTURA em favor de LUIZ HENRIQUE CAETANO BARCELOS, nascido em 09/12/1991, filho de Amaro Francisco Barcelos e de Marilza Caetano Barcelos, CPF: 132.150.047-55, a fim de que seja colocado em liberdade, se por outro motivo não estiver preso. Deverá constar expressamente do alvará de soltura a advertência ao autuado quanto ao estrito dever de observar as obrigações e medidas cautelares fixadas em audiência de custódia (ID 297596865), consistentes em: a) comparecer a todos os atos do processo perante o Juízo natural competente; b) proibição de mudança de endereço sem prévia comunicação ao Juízo que o processará; advertindo-o de que o descumprimento injustificado de quaisquer das condições acarretará a imediata revogação do benefício e a decretação de sua prisão preventiva, na forma do artigo 282, § 4º, e artigo 312, § 1º, ambos do Código de Processo Penal. Cumprida a providência com a urgência que o ato reclama, remetam-se os autos ao Juízo Natural competente. CONFIRO a esta decisão força de MANDADO DE INTIMAÇÃO e ALVARÁ DE SOLTURA, para que o autuado seja posto imediatamente em liberdade, salvo se por outro motivo estiver preso. Intimem-se a defesa técnica e dê-se ciência ao Ministério Público. Cumpra-se com urgência. Brasília/DF, datado e assinado eletronicamente.",
+      "numero_processo": "07263045520268070020",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110900200054100000269425196",
+      "tipoDocumento": "Decisão",
+      "nomeClasse": "AUTO DE PRISãO EM FLAGRANTE",
+      "codigoClasse": "280",
+      "numeroComunicacao": 1,
+      "ativo": true,
+      "hash": "bQ19VxvmEYMoC1hmT8oVpk64eny8lp",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0726304-55.2026.8.07.0020",
+      "destinatarios": [
+        {
+          "nome": "LUIZ HENRIQUE CAETANO BARCELOS",
+          "polo": "P",
+          "comunicacao_id": 780573615
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1473969691,
+          "comunicacao_id": 780573615,
+          "advogado_id": 4508915,
+          "created_at": "2026-11-09 00:25:18",
+          "updated_at": "2026-11-09 00:25:18",
+          "advogado": {
+            "id": 4508915,
+            "nome": "DANIELA RAMOS NOGUEIRA FARIA",
+            "numero_oab": "19499",
+            "uf_oab": "ES"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780574872,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "Núcleo Permanente de Plantão",
+      "idOrgao": 60469,
+      "texto": "Poder Judiciário da União TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 1VCRTJAGCL 1ª Vara Criminal e do Tribunal do Júri de Águas Claras Número do processo: 0726304-55.2026.8.07.0020 Classe judicial: AUTO DE PRISÃO EM FLAGRANTE (280) AUTORIDADE POLICIAL: POLICIA CIVIL DO DISTRITO FEDERAL FLAGRANTEADO: LUIZ HENRIQUE CAETANO BARCELOS DECISÃO Trata-se de pedido de reconsideração deduzido pela defesa técnica de LUIZ HENRIQUE CAETANO BARCELOS (ID 297603037), em face da decisão interlocutória (ID 297598593) que indeferiu, por ora, a expedição de alvará de soltura em razão de o comprovante anteriormente juntado (ID 297599421) retratar mero agendamento de pagamento bancário. Em sua nova manifestação (ID 297603037), a defesa carreou aos autos o respectivo comprovante definitivo de quitação bancária (ID 297603038). Consoante se infere dos autos, o autuado foi preso em flagrante pela suposta prática do delito tipificado no artigo 306 da Lei nº 9.503/1997. Submetido à audiência de custódia perante o Núcleo Permanente de Audiências de Custódia – NAC em 08/11/2026 (ID 297596865), foi deferida a concessão de liberdade provisória com imposição de medidas cautelares diversas da prisão, dentre as quais o recolhimento de fiança arbitrada no valor correspondente a 1 (um) salário mínimo, além do comparecimento a todos os atos do processo e a proibição de mudança de endereço sem prévia comunicação do Juízo competente. Expedida a respectiva guia de depósito judicial sob o ID 297592140, a defesa inicialmente acostou aos autos comprovante de operação que indicava agendamento bancário, ensejando a decisão de ID 297598593. Ato contínuo, foram juntados o pedido de reconsideração (ID 297603037) e o novo comprovante de pagamento (ID 297603038). Os autos foram encaminhados à manifestação do Ministério Público (ID 297607480), sobrevindo o pronunciamento ministerial correlato (ID 297609848). É o relatório do essencial. Decido. A pretensão defensiva comporta imediato acolhimento. A liberdade provisória constitui garantia de envergadura constitucional, lastreada na presunção de não culpabilidade (artigo 5º, inciso LVII, da Constituição Federal), de modo que a privação cautelar da liberdade traduz medida excepcional, reservada exclusivamente às hipóteses de inequívoca demonstração dos requisitos autorizadores da segregação preventiva estabelecidos no artigo 312 do Código de Processo Penal. No caso em apreço, o próprio Juízo que presidiu o ato de custódia assentou fundamentadamente a ausência de periculum libertatis autorizador da prisão preventiva, destacando a primariedade do autuado, a ausência de violência ou grave ameaça contra a pessoa na conduta imputada, a suficiência da fixação de residência lícita e a suficiência de medidas cautelares alternativas para salvaguardar a aplicação da lei penal e a higidez da instrução criminal (ID 297596865). A única pendência que obstava a imediata restituição do status libertatis do autuado cingia-se à idoneidade formal da comprovação do pagamento da contracautela financeira arbitrada, porquanto a defesa havia exibido mero agendamento programado de transação bancária (ID 297599421), o que, nos termos da decisão de ID 297598593, impossibilitava atestar o efetivo ingresso do valor aos cofres judiciais. Ocorre que, sanando o vício apontado, a defesa trouxe ao feito o documento carreado sob o ID 297603038, o qual retrata a efetivação do pagamento da guia de fiança judicial (ID 297592140) no montante de 1 (um) salário mínimo, inexistindo dúvida quanto ao adimplemento integral e perfeito da obrigação imposta pelo juízo de custódia. Portanto, demonstrada a satisfação integral de todas as condições estabelecidas na ata de audiência de custódia (ID 297596865), impõe-se a expedição incontinenti da respectiva ordem liberatória. Ante o exposto, DEFIRO O PEDIDO formulado pela defesa (ID 297603037) e determino a IMEDIATA EXPEDIÇÃO DE ALVARÁ DE SOLTURA em favor de LUIZ HENRIQUE CAETANO BARCELOS, nascido em 09/12/1991, filho de Amaro Francisco Barcelos e de Marilza Caetano Barcelos, CPF: 132.150.047-55, a fim de que seja colocado em liberdade, se por outro motivo não estiver preso. Deverá constar expressamente do alvará de soltura a advertência ao autuado quanto ao estrito dever de observar as obrigações e medidas cautelares fixadas em audiência de custódia (ID 297596865), consistentes em: a) comparecer a todos os atos do processo perante o Juízo natural competente; b) proibição de mudança de endereço sem prévia comunicação ao Juízo que o processará; advertindo-o de que o descumprimento injustificado de quaisquer das condições acarretará a imediata revogação do benefício e a decretação de sua prisão preventiva, na forma do artigo 282, § 4º, e artigo 312, § 1º, ambos do Código de Processo Penal. Cumprida a providência com a urgência que o ato reclama, remetam-se os autos ao Juízo Natural competente. CONFIRO a esta decisão força de MANDADO DE INTIMAÇÃO e ALVARÁ DE SOLTURA, para que o autuado seja posto imediatamente em liberdade, salvo se por outro motivo estiver preso. Intimem-se a defesa técnica e dê-se ciência ao Ministério Público. Cumpra-se com urgência. Brasília/DF, datado e assinado eletronicamente.",
+      "numero_processo": "07263045520268070020",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110900200054100000269425196",
+      "tipoDocumento": "Decisão",
+      "nomeClasse": "AUTO DE PRISãO EM FLAGRANTE",
+      "codigoClasse": "280",
+      "numeroComunicacao": 2,
+      "ativo": true,
+      "hash": "mw37ay8Ak6rdCyC5TwpELdY4dOjxNQ",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0726304-55.2026.8.07.0020",
+      "destinatarios": [
+        {
+          "nome": "LUIZ HENRIQUE CAETANO BARCELOS",
+          "polo": "P",
+          "comunicacao_id": 780574872
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1473972336,
+          "comunicacao_id": 780574872,
+          "advogado_id": 4508915,
+          "created_at": "2026-11-09 00:56:48",
+          "updated_at": "2026-11-09 00:56:48",
+          "advogado": {
+            "id": 4508915,
+            "nome": "DANIELA RAMOS NOGUEIRA FARIA",
+            "numero_oab": "19499",
+            "uf_oab": "ES"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780582216,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "1ª Vara Cível de Taguatinga",
+      "idOrgao": 42342,
+      "texto": "Poder Judiciário da União TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 1ª Vara Cível de Taguatinga Número do processo: 0718522-36.2026.8.07.0007 Classe judicial: PETIÇÃO CÍVEL (241) REQUERENTE: MARCUS VINICIUS HENRIQUES MACHADO REQUERIDO: BANCO DO BRASIL SA CERTIDÃO Tendo em vista a juntada ao processo, pela Contadoria-Partidoria de Taguatinga/DF, dos demonstrativos do cálculo das custas finais, e em cumprimento ao disposto no artigo 100, § 1º do Provimento Geral da Corregedoria, fica(m) a(s) parte(s) AUTORA intimada(s) na(s) pessoa(s) de seu(s) advogado(s), por publicação, para efetuar(em) o pagamento das custas finais no prazo de 5 (cinco) dias úteis. Para a emissão da guia de custas judiciais, acesse a página do Tribunal (www.tjdft.jus.br) no link Custas Judiciais, ou procure um dos postos de Apoio Judiciário da Corregedoria localizados nos fóruns. Efetuado o pagamento, deverá a parte anexar o comprovante autenticado ao processo, para as devidas baixas e anotações de praxe. DOCUMENTO DATADO E ASSINADO ELETRONICAMENTE CONFORME CERTIFICAÇÃO DIGITAL.",
+      "numero_processo": "07185223620268070007",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110819444951700000269439895",
+      "tipoDocumento": "Certidão",
+      "nomeClasse": "PETIçãO CíVEL",
+      "codigoClasse": "241",
+      "numeroComunicacao": 3,
+      "ativo": true,
+      "hash": "bqG7X2owQZVwCoT7Tdl7n4Yek9aWLO",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0718522-36.2026.8.07.0007",
+      "destinatarios": [
+        {
+          "nome": "MARCUS VINICIUS HENRIQUES MACHADO",
+          "polo": "A",
+          "comunicacao_id": 780582216
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1473983698,
+          "comunicacao_id": 780582216,
+          "advogado_id": 1901028,
+          "created_at": "2026-11-09 02:14:02",
+          "updated_at": "2026-11-09 02:14:02",
+          "advogado": {
+            "id": 1901028,
+            "nome": "ROBERTO CEZAR PINHEIRO DOS SANTOS",
+            "numero_oab": "74261",
+            "uf_oab": "DF"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780586527,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "1ª Vara Cível, de Família e de Órfãos e Sucessões de Santa Maria",
+      "idOrgao": 41392,
+      "texto": "Poder Judiciário da União TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 1VCFOSSMA 1ª Vara Cível, de Família e de Órfãos e Sucessões de Santa Maria Número do processo: 0707622-82.2026.8.07.0010 Classe judicial: RECONHECIMENTO E EXTINÇÃO DE UNIÃO ESTÁVEL (12763) REQUERENTE: A. C. M. D. S. REQUERIDO: G. M. P. C. DESPACHO As partes celebraram acordo para reconhecimento e dissolução da união estável, com partilha dos direitos e obrigações patrimoniais (ID 291615794). O Ministério Público manifestou-se favoravelmente à homologação (ID 291772999). Contudo, as partes não apresentaram as certidões de estado civil atualizadas nem os documentos relativos à situação jurídica dos imóveis, apesar da prorrogação do prazo concedida no ID 294684904, conforme certidão de ID 296565131. Intimem-se pessoalmente as partes para, no prazo comum de 15 (quinze) dias, apresentarem: a) certidões de nascimento ou casamento atualizadas, expedidas há menos de 90 (noventa) dias, para verificação de eventuais impedimentos ao reconhecimento da união estável; b) quanto ao imóvel situado no módulo 05, lote 08, Residencial Santa Maria, Santa Maria/DF, certidão de inexistência de matrícula individualizada, instrumento de cessão de direitos mencionado no acordo e documentos disponíveis que comprovem a cadeia possessória; c) quanto ao imóvel situado na quadra 08, lote 23, Residencial Encanto do Lago II, Alexânia/GO, certidão de matrícula individualizada ou, inexistindo, certidão negativa correspondente, acompanhada dos documentos disponíveis relativos à situação possessória, sem prejuízo do contrato já apresentado no ID 281707006. A documentação é necessária para verificar a regularidade da união estável e delimitar os direitos patrimoniais objeto da transação, sem conferir à homologação efeitos de regularização fundiária ou eficácia perante terceiros. Decorrido o prazo, com ou sem manifestação, voltem os autos conclusos para deliberação sobre a homologação do acordo, inclusive quanto à possibilidade de homologação parcial, caso persista impedimento restrito à partilha patrimonial. Intime-se. (documento datado e assinado eletronicamente)",
+      "numero_processo": "07076228220268070010",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110317500938000000268553898",
+      "tipoDocumento": "Despacho",
+      "nomeClasse": "Reconhecimento e Extinção de União Estável",
+      "codigoClasse": "12763",
+      "numeroComunicacao": 4,
+      "ativo": true,
+      "hash": "Emone3zr8ZekC7I3TBXAKgRABQLjKw",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0707622-82.2026.8.07.0010",
+      "destinatarios": [
+        {
+          "nome": "A. C. M. D. S.",
+          "polo": "A",
+          "comunicacao_id": 780586527
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1473989815,
+          "comunicacao_id": 780586527,
+          "advogado_id": 929092,
+          "created_at": "2026-11-09 02:56:05",
+          "updated_at": "2026-11-09 02:56:05",
+          "advogado": {
+            "id": 929092,
+            "nome": "EVONEY JOSE LEITE",
+            "numero_oab": "59846",
+            "uf_oab": "DF"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780587840,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "Auditoria Militar e Vara de Precatórias do Distrito Federal",
+      "idOrgao": 43430,
+      "texto": "Intime-se.",
+      "numero_processo": "08041913020268070016",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110615512010800000269286116",
+      "tipoDocumento": "Decisão",
+      "nomeClasse": "CARTA PRECATóRIA CíVEL",
+      "codigoClasse": "261",
+      "numeroComunicacao": 5,
+      "ativo": true,
+      "hash": "JKOdGxm7gYmdCPc1T7mM5KZy5DBkl2",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0804191-30.2026.8.07.0016",
+      "destinatarios": [
+        {
+          "nome": "CARLOS NUNES",
+          "polo": "A",
+          "comunicacao_id": 780587840
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1473991901,
+          "comunicacao_id": 780587840,
+          "advogado_id": 53099,
+          "created_at": "2026-11-09 03:08:50",
+          "updated_at": "2026-11-09 03:08:50",
+          "advogado": {
+            "id": 53099,
+            "nome": "PAULO ARGEU SARAIVA FERNANDES",
+            "numero_oab": "28408",
+            "uf_oab": "RS"
+          }
+        },
+        {
+          "id": 1473991900,
+          "comunicacao_id": 780587840,
+          "advogado_id": 49449,
+          "created_at": "2026-11-09 03:08:50",
+          "updated_at": "2026-11-09 03:08:50",
+          "advogado": {
+            "id": 49449,
+            "nome": "JULIA SCHNEIDER FERNANDES",
+            "numero_oab": "98315",
+            "uf_oab": "RS"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780589610,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "14ª Vara Cível de Brasília",
+      "idOrgao": 42347,
+      "texto": "Número do processo: 0705086-28.2026.8.07.0001 Classe judicial: MONITÓRIA (40) AUTOR: REDE D'OR SAO LUIZ S.A. REU: MARINA MOTTA DE CARVALHO CERTIDÃO Nos termos da Portaria nº 02/2024 deste Juízo, que delega competências aos servidores, intimem-se as partes para que informem se pretendem produzir outras provas além daquelas já inseridas no feito, especificando-as, no prazo de 15 (quinze) dias. Em caso positivo, deverão esclarecer a finalidade e utilidade para o desate da controvérsia, frente à questão de direito material em julgamento. BRASÍLIA-DF, 9 de novembro de 2026. ILDETE DE CASTRO Servidor Geral",
+      "numero_processo": "07050862820268070001",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110903463066900000269445303",
+      "tipoDocumento": "Certidão",
+      "nomeClasse": "MONITóRIA",
+      "codigoClasse": "40",
+      "numeroComunicacao": 6,
+      "ativo": true,
+      "hash": "bgeNaPz7wR5NCWf8T9e5oP6BMJpDrL",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0705086-28.2026.8.07.0001",
+      "destinatarios": [
+        {
+          "nome": "REDE D'OR SAO LUIZ S.A.",
+          "polo": "A",
+          "comunicacao_id": 780589610
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1473994073,
+          "comunicacao_id": 780589610,
+          "advogado_id": 2751757,
+          "created_at": "2026-11-09 03:47:23",
+          "updated_at": "2026-11-09 03:47:23",
+          "advogado": {
+            "id": 2751757,
+            "nome": "RAFAEL ALFREDI DE MATOS",
+            "numero_oab": "23739",
+            "uf_oab": "BA"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780599252,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "6ª Vara Cível de Brasília",
+      "idOrgao": 42355,
+      "texto": "PODER JUDICIÁRIO DA UNIÃO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 6ª Vara Cível de Brasília ASSUNTO: REGIME HOSPITALAR OU DOMICILIAR DURANTE PERÍODO DE INTERNAÇÃO (12863) PROCEDIMENTO COMUM CÍVEL (7) PROCESSO: 0751768-41.2026.8.07.0001 AUTOR: MARIA DAS DORES ARANHA E SILVA LENAT REPRESENTANTE LEGAL: ANA LIGIA ARANHA LENAT REU: SAMEDIL - SERVICOS DE ATENDIMENTO MEDICO S/A Decisão Interlocutória Mantenho a decisão agravada por seus próprios fundamentos, nos termos do art. 1.018 do CPC. Ante a notícia do falecimento da parte autora, consoante certidão de óbito de ID 295067106, defiro o pedido de ID 295067105 e determino a suspensão do processo pelo prazo de 30 dias, a fim de que haja a regularização do polo ativo da ação, mediante indicação do inventariante, com a juntada do respectivo termo, ou por meio da habilitação dos herdeiros da autora falecida, consoante arts. 313, I e 689, do CPC. Intimem-se. GABRIELA JARDON GUIMARÃES DE FARIA Juíza de Direito * documento datado e assinado eletronicamente",
+      "numero_processo": "07517684120268070001",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110618212034500000269151564",
+      "tipoDocumento": "Decisão",
+      "nomeClasse": "PROCEDIMENTO COMUM CíVEL",
+      "codigoClasse": "7",
+      "numeroComunicacao": 7,
+      "ativo": true,
+      "hash": "G9JqKnM28ZBmC2tOTBm4jM6WjAkoyd",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0751768-41.2026.8.07.0001",
+      "destinatarios": [
+        {
+          "nome": "MARIA DAS DORES ARANHA E SILVA LENAT",
+          "polo": "A",
+          "comunicacao_id": 780599252
+        },
+        {
+          "nome": "SAMEDIL - SERVICOS DE ATENDIMENTO MEDICO S/A",
+          "polo": "P",
+          "comunicacao_id": 780599252
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1474009443,
+          "comunicacao_id": 780599252,
+          "advogado_id": 1377335,
+          "created_at": "2026-11-09 04:58:46",
+          "updated_at": "2026-11-09 04:58:46",
+          "advogado": {
+            "id": 1377335,
+            "nome": "FABIANO CARVALHO DE BRITO",
+            "numero_oab": "105893",
+            "uf_oab": "RJ"
+          }
+        },
+        {
+          "id": 1474009442,
+          "comunicacao_id": 780599252,
+          "advogado_id": 3096134,
+          "created_at": "2026-11-09 04:58:46",
+          "updated_at": "2026-11-09 04:58:46",
+          "advogado": {
+            "id": 3096134,
+            "nome": "IGOR GABRIEL SALES DIAS",
+            "numero_oab": "58103",
+            "uf_oab": "DF"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780599254,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "6ª Vara Cível de Brasília",
+      "idOrgao": 42355,
+      "texto": "PODER JUDICIÁRIO DA UNIÃO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 6ª Vara Cível de Brasília ASSUNTO: Valor da Execução / Cálculo / Atualização (9149) CUMPRIMENTO PROVISÓRIO DE SENTENÇA (157) PROCESSO: 0731086-65.2026.8.07.0001 EXEQUENTE: LIGIA RAIANE CRUZ BEZERRA, FLAVIA DE AZEVEDO PEREIRA, ADELMAR LEITE DA SILVA, H. F. A. C. EXECUTADO: NOTRE DAME INTERMEDICA SAUDE S.A., REDE D'OR SAO LUIZ S.A. Decisão Interlocutória Em tempo, desbloqueie-se, em benefício da REDE D'OR SAO LUIZ S/A, o valor de R$ 85.593,99, constrito via SISBAJUD em conta mantida no Banco do Brasil (ID 296041402), por configurar excesso de bloqueio, uma vez que o montante integral da penhora determinada na decisão de ID 295528463 já foi transferido para conta judicial vinculada a este Juízo, conforme extrato anexo. No mais, cumpra-se o despacho de ID 296920797. * documento datado e assinado eletronicamente",
+      "numero_processo": "07310866520268070001",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110618212095800000269185827",
+      "tipoDocumento": "Decisão",
+      "nomeClasse": "CUMPRIMENTO PROVISóRIO DE SENTENçA",
+      "codigoClasse": "157",
+      "numeroComunicacao": 8,
+      "ativo": true,
+      "hash": "kW5ljVaJnRkdC7sDTelJAn6Ave9mDO",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0731086-65.2026.8.07.0001",
+      "destinatarios": [
+        {
+          "nome": "ADELMAR LEITE DA SILVA",
+          "polo": "A",
+          "comunicacao_id": 780599254
+        },
+        {
+          "nome": "FLAVIA DE AZEVEDO PEREIRA",
+          "polo": "A",
+          "comunicacao_id": 780599254
+        },
+        {
+          "nome": "H. F. A. C.",
+          "polo": "A",
+          "comunicacao_id": 780599254
+        },
+        {
+          "nome": "LIGIA RAIANE CRUZ BEZERRA",
+          "polo": "A",
+          "comunicacao_id": 780599254
+        },
+        {
+          "nome": "NOTRE DAME INTERMEDICA SAUDE S.A.",
+          "polo": "P",
+          "comunicacao_id": 780599254
+        },
+        {
+          "nome": "REDE D'OR SAO LUIZ S.A.",
+          "polo": "P",
+          "comunicacao_id": 780599254
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1474009451,
+          "comunicacao_id": 780599254,
+          "advogado_id": 3042834,
+          "created_at": "2026-11-09 04:58:47",
+          "updated_at": "2026-11-09 04:58:47",
+          "advogado": {
+            "id": 3042834,
+            "nome": "GUSTAVO ANTONIO FERES PAIXAO",
+            "numero_oab": "53701",
+            "uf_oab": "DF"
+          }
+        },
+        {
+          "id": 1474009450,
+          "comunicacao_id": 780599254,
+          "advogado_id": 3560802,
+          "created_at": "2026-11-09 04:58:47",
+          "updated_at": "2026-11-09 04:58:47",
+          "advogado": {
+            "id": 3560802,
+            "nome": "ANDRE MENESCAL GUEDES",
+            "numero_oab": "19212",
+            "uf_oab": "MA"
+          }
+        },
+        {
+          "id": 1474009449,
+          "comunicacao_id": 780599254,
+          "advogado_id": 438968,
+          "created_at": "2026-11-09 04:58:47",
+          "updated_at": "2026-11-09 04:58:47",
+          "advogado": {
+            "id": 438968,
+            "nome": "EMILLYN HEVELLYN RODRIGUES DE SOUZA",
+            "numero_oab": "46745",
+            "uf_oab": "DF"
+          }
+        },
+        {
+          "id": 1474009448,
+          "comunicacao_id": 780599254,
+          "advogado_id": 438968,
+          "created_at": "2026-11-09 04:58:47",
+          "updated_at": "2026-11-09 04:58:47",
+          "advogado": {
+            "id": 438968,
+            "nome": "EMILLYN HEVELLYN RODRIGUES DE SOUZA",
+            "numero_oab": "46745",
+            "uf_oab": "DF"
+          }
+        },
+        {
+          "id": 1474009447,
+          "comunicacao_id": 780599254,
+          "advogado_id": 4607519,
+          "created_at": "2026-11-09 04:58:47",
+          "updated_at": "2026-11-09 04:58:47",
+          "advogado": {
+            "id": 4607519,
+            "nome": "MAIANE VILAR PERIN",
+            "numero_oab": "86649",
+            "uf_oab": "DF"
+          }
+        },
+        {
+          "id": 1474009446,
+          "comunicacao_id": 780599254,
+          "advogado_id": 438968,
+          "created_at": "2026-11-09 04:58:47",
+          "updated_at": "2026-11-09 04:58:47",
+          "advogado": {
+            "id": 438968,
+            "nome": "EMILLYN HEVELLYN RODRIGUES DE SOUZA",
+            "numero_oab": "46745",
+            "uf_oab": "DF"
+          }
+        },
+        {
+          "id": 1474009445,
+          "comunicacao_id": 780599254,
+          "advogado_id": 4607519,
+          "created_at": "2026-11-09 04:58:47",
+          "updated_at": "2026-11-09 04:58:47",
+          "advogado": {
+            "id": 4607519,
+            "nome": "MAIANE VILAR PERIN",
+            "numero_oab": "86649",
+            "uf_oab": "DF"
+          }
+        },
+        {
+          "id": 1474009444,
+          "comunicacao_id": 780599254,
+          "advogado_id": 438968,
+          "created_at": "2026-11-09 04:58:47",
+          "updated_at": "2026-11-09 04:58:47",
+          "advogado": {
+            "id": 438968,
+            "nome": "EMILLYN HEVELLYN RODRIGUES DE SOUZA",
+            "numero_oab": "46745",
+            "uf_oab": "DF"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780599255,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "6ª Vara Cível de Brasília",
+      "idOrgao": 42355,
+      "texto": "PODER JUDICIÁRIO DA UNIÃO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 6ª Vara Cível de Brasília ASSUNTO: Indenização por Dano Material (10439) CUMPRIMENTO DE SENTENÇA (156) PROCESSO: 0741655-96.2024.8.07.0001 EXEQUENTE: DIOGO RODRIGUES DE SOUSA SANTOS, WALTER VIANA SOCIEDADE INDIVIDUAL DE ADVOCACIA EXECUTADO: SOCIETE AIR FRANCE Decisão Interlocutória Ante a certidão de ID 297435021, corrijo o erro material constante da sentença de ID 296891420, para fazer constar que a quantia depositada judicialmente corresponde a R$ 136.730,65 (cento e trinta e seis mil, setecentos e trinta reais e sessenta e cinco centavos). Expeça-se alvará de levantamento em favor da parte exequente, referente à integralidade do saldo existente na conta judicial. Intimem-se. GABRIELA JARDON GUIMARÃES DE FARIA Juíza de Direito * documento datado e assinado eletronicamente",
+      "numero_processo": "07416559620248070001",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110618212034000000269292710",
+      "tipoDocumento": "Decisão",
+      "nomeClasse": "CUMPRIMENTO DE SENTENçA",
+      "codigoClasse": "156",
+      "numeroComunicacao": 9,
+      "ativo": true,
+      "hash": "gdDzaKrk7RJvCaUwT8BagXRbBEe3Nl",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0741655-96.2024.8.07.0001",
+      "destinatarios": [
+        {
+          "nome": "DIOGO RODRIGUES DE SOUSA SANTOS",
+          "polo": "A",
+          "comunicacao_id": 780599255
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1474009452,
+          "comunicacao_id": 780599255,
+          "advogado_id": 1514390,
+          "created_at": "2026-11-09 04:58:47",
+          "updated_at": "2026-11-09 04:58:47",
+          "advogado": {
+            "id": 1514390,
+            "nome": "WALTER VIANA SILVA",
+            "numero_oab": "19022",
+            "uf_oab": "DF"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780599256,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "6ª Vara Cível de Brasília",
+      "idOrgao": 42355,
+      "texto": "Poder Judiciário da União TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 6VARCIVBSB 6ª Vara Cível de Brasília Número dos autos: 0739333-79.2019.8.07.0001 Classe judicial: CUMPRIMENTO DE SENTENÇA (156) EXEQUENTE: GRACILIANO MONTELO DE SOUSA EXECUTADO: ALOISIO DOS SANTOS PINTO DECISÃO Ante a penhora salarial em curso, retornem os autos ao arquivo provisório, na forma das decisões precedentes. GABRIELA JARDON GUIMARÃES FARIA Juíza de Direito",
+      "numero_processo": "07393337920198070001",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110618212016600000269190947",
+      "tipoDocumento": "Decisão",
+      "nomeClasse": "CUMPRIMENTO DE SENTENçA",
+      "codigoClasse": "156",
+      "numeroComunicacao": 10,
+      "ativo": true,
+      "hash": "jlx8NKdwzZKECmuPTKe7DgRbD1mrEX",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0739333-79.2019.8.07.0001",
+      "destinatarios": [
+        {
+          "nome": "GRACILIANO MONTELO DE SOUSA",
+          "polo": "A",
+          "comunicacao_id": 780599256
+        },
+        {
+          "nome": "ALOISIO DOS SANTOS PINTO",
+          "polo": "P",
+          "comunicacao_id": 780599256
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1474009454,
+          "comunicacao_id": 780599256,
+          "advogado_id": 383002,
+          "created_at": "2026-11-09 04:58:48",
+          "updated_at": "2026-11-09 04:58:48",
+          "advogado": {
+            "id": 383002,
+            "nome": "FABIO HENRIQUE BINICHESKI",
+            "numero_oab": "16980",
+            "uf_oab": "DF"
+          }
+        },
+        {
+          "id": 1474009453,
+          "comunicacao_id": 780599256,
+          "advogado_id": 530927,
+          "created_at": "2026-11-09 04:58:48",
+          "updated_at": "2026-11-09 04:58:48",
+          "advogado": {
+            "id": 530927,
+            "nome": "GILSON CARLOS ELVIRA LOPES",
+            "numero_oab": "18253",
+            "uf_oab": "DF"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780599257,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "6ª Vara Cível de Brasília",
+      "idOrgao": 42355,
+      "texto": "PODER JUDICIÁRIO DA UNIÃO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 6ª Vara Cível de Brasília ASSUNTO: Seguro (9597) CUMPRIMENTO DE SENTENÇA (156) PROCESSO: 0718963-69.2025.8.07.0001 EXEQUENTE: LUIZ CESAR MATHEUS GOTTSCHALL EXECUTADO: ALLIANZ SEGUROS S/A Decisão Interlocutória Ante a concordância externada pelas partes, homologo o cálculo de ID 294129112 elaborado pelo NUCALCIV, reconhecendo-se o saldo remanescente de R$ 82,80, sujeito à atualização monetária e juros legais até a data do efetivo pagamento e intimo a parte executada a promover o depósito do referido valor, no prazo de 15 (quinze) dias, acrescido da atualização legal incidente até a data da quitação, sob pena de bloqueio SISBAJUD. No mais, determino a liberação, em favor da parte exequente, dos valores residuais constantes da conta judicial, no montante apurado pela Contadoria ID 293046329, no valor de R$ 1.469,12 (Um mil, quatrocentos e sessenta e nove reais e doze centavos) e eventuais juros e correção monetária equivalentes, mediante alvará, observando os dados indicados (Patrono MARCUS AURELIUS ARAGÃO VERAS - Dados Bancários: 001 - Banco do Brasil S/A - Agência 1503-2, Conta Corrente: 100.145-0 - Chave PIX assessoria.juridica@outlook.com.br). Cumpra-se e intimem-se. GABRIELA JARDON GUIMARÃES DE FARIA Juíza de Direito * documento datado e assinado eletronicamente",
+      "numero_processo": "07189636920258070001",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110618212039000000269178181",
+      "tipoDocumento": "Decisão",
+      "nomeClasse": "CUMPRIMENTO DE SENTENçA",
+      "codigoClasse": "156",
+      "numeroComunicacao": 11,
+      "ativo": true,
+      "hash": "LrEbP1yJdRldCjF1T7E5adReXxa8G2",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0718963-69.2025.8.07.0001",
+      "destinatarios": [
+        {
+          "nome": "LUIZ CESAR MATHEUS GOTTSCHALL",
+          "polo": "A",
+          "comunicacao_id": 780599257
+        },
+        {
+          "nome": "ALLIANZ SEGUROS S/A",
+          "polo": "P",
+          "comunicacao_id": 780599257
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1474009456,
+          "comunicacao_id": 780599257,
+          "advogado_id": 1145664,
+          "created_at": "2026-11-09 04:58:48",
+          "updated_at": "2026-11-09 04:58:48",
+          "advogado": {
+            "id": 1145664,
+            "nome": "MARCUS AURELIUS ARAGAO VERAS",
+            "numero_oab": "34700",
+            "uf_oab": "DF"
+          }
+        },
+        {
+          "id": 1474009455,
+          "comunicacao_id": 780599257,
+          "advogado_id": 226487,
+          "created_at": "2026-11-09 04:58:48",
+          "updated_at": "2026-11-09 04:58:48",
+          "advogado": {
+            "id": 226487,
+            "nome": "JACO CARLOS SILVA COELHO",
+            "numero_oab": "233550",
+            "uf_oab": "DF"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780599258,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "6ª Vara Cível de Brasília",
+      "idOrgao": 42355,
+      "texto": "PODER JUDICIÁRIO DA UNIÃO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 6ª Vara Cível de Brasília ASSUNTO: Inadimplemento (7691) CUMPRIMENTO DE SENTENÇA (156) PROCESSO: 0751493-63.2024.8.07.0001 EXEQUENTE: RITA TRINDADE SPA MEDICO ODONTOLOGICO SS LTDA - EPP EXECUTADO: ALEXANDRE ANTONIO CAETANO Despacho Manifeste-se a parte exequente acerca da petição de ID 295243733, no prazo de 5 (cinco) dias. Em seguida, voltem conclusos. GABRIELA JARDON GUIMARÃES DE FARIA Juíza de Direito * documento datado e assinado eletronicamente",
+      "numero_processo": "07514936320248070001",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110618212189200000269190956",
+      "tipoDocumento": "Despacho",
+      "nomeClasse": "CUMPRIMENTO DE SENTENçA",
+      "codigoClasse": "156",
+      "numeroComunicacao": 12,
+      "ativo": true,
+      "hash": "2wEp4n8JxZ1kCkSeTaqbgVR1ObAW3k",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0751493-63.2024.8.07.0001",
+      "destinatarios": [
+        {
+          "nome": "RITA TRINDADE SPA MEDICO ODONTOLOGICO SS LTDA - EPP",
+          "polo": "A",
+          "comunicacao_id": 780599258
+        },
+        {
+          "nome": "ALEXANDRE ANTONIO CAETANO",
+          "polo": "P",
+          "comunicacao_id": 780599258
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1474009460,
+          "comunicacao_id": 780599258,
+          "advogado_id": 1822918,
+          "created_at": "2026-11-09 04:58:49",
+          "updated_at": "2026-11-09 04:58:49",
+          "advogado": {
+            "id": 1822918,
+            "nome": "MARTA VALERIA DE AZEVEDO BOMFIM LACERDA E SILVA",
+            "numero_oab": "52719",
+            "uf_oab": "MG"
+          }
+        },
+        {
+          "id": 1474009459,
+          "comunicacao_id": 780599258,
+          "advogado_id": 1526801,
+          "created_at": "2026-11-09 04:58:49",
+          "updated_at": "2026-11-09 04:58:49",
+          "advogado": {
+            "id": 1526801,
+            "nome": "ISRAEL MARCOS DE SOUSA SANTANA",
+            "numero_oab": "46411",
+            "uf_oab": "DF"
+          }
+        },
+        {
+          "id": 1474009458,
+          "comunicacao_id": 780599258,
+          "advogado_id": 1494611,
+          "created_at": "2026-11-09 04:58:49",
+          "updated_at": "2026-11-09 04:58:49",
+          "advogado": {
+            "id": 1494611,
+            "nome": "LUANA CRUZ KUSTER",
+            "numero_oab": "18846",
+            "uf_oab": "ES"
+          }
+        },
+        {
+          "id": 1474009457,
+          "comunicacao_id": 780599258,
+          "advogado_id": 1494614,
+          "created_at": "2026-11-09 04:58:49",
+          "updated_at": "2026-11-09 04:58:49",
+          "advogado": {
+            "id": 1494614,
+            "nome": "ISAIAS DINIZ NUNES",
+            "numero_oab": "27902",
+            "uf_oab": "DF"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780599259,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "6ª Vara Cível de Brasília",
+      "idOrgao": 42355,
+      "texto": "PODER JUDICIÁRIO DA UNIÃO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 6ª Vara Cível de Brasília ASSUNTO: Previdência privada (4805) CUMPRIMENTO DE SENTENÇA (156) PROCESSO: 0730168-03.2022.8.07.0001 EXEQUENTE: SONIA LIMA DOS SANTOS OLIVEIRA EXECUTADO: FUNDACAO DOS ECONOMIARIOS FEDERAIS FUNCEF Decisão Interlocutória Fica o executado intimado para se manifestar acerca do alegado valor remanescente da dívida de ID 295111655, no prazo de 15 (quinze) dias, sob pena de penhora. Após, concluso. * documento datado e assinado eletronicamente",
+      "numero_processo": "07301680320228070001",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110618212222500000269221983",
+      "tipoDocumento": "Decisão",
+      "nomeClasse": "CUMPRIMENTO DE SENTENçA",
+      "codigoClasse": "156",
+      "numeroComunicacao": 13,
+      "ativo": true,
+      "hash": "NqMO79lz3ZP7CWi3Tgy2n76mDByKEp",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0730168-03.2022.8.07.0001",
+      "destinatarios": [
+        {
+          "nome": "SONIA LIMA DOS SANTOS OLIVEIRA",
+          "polo": "A",
+          "comunicacao_id": 780599259
+        },
+        {
+          "nome": "FUNDACAO DOS ECONOMIARIOS FEDERAIS FUNCEF",
+          "polo": "P",
+          "comunicacao_id": 780599259
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1474009462,
+          "comunicacao_id": 780599259,
+          "advogado_id": 2255587,
+          "created_at": "2026-11-09 04:58:50",
+          "updated_at": "2026-11-09 04:58:50",
+          "advogado": {
+            "id": 2255587,
+            "nome": "LUCIANO AUGUSTO TASINAFO RODRIGUES LOURO",
+            "numero_oab": "215839",
+            "uf_oab": "SP"
+          }
+        },
+        {
+          "id": 1474009461,
+          "comunicacao_id": 780599259,
+          "advogado_id": 2336379,
+          "created_at": "2026-11-09 04:58:50",
+          "updated_at": "2026-11-09 04:58:50",
+          "advogado": {
+            "id": 2336379,
+            "nome": "JOSE EYMARD LOGUERCIO",
+            "numero_oab": "1441",
+            "uf_oab": "DF"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780599261,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "6ª Vara Cível de Brasília",
+      "idOrgao": 42355,
+      "texto": "PODER JUDICIÁRIO DA UNIÃO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 6ª Vara Cível de Brasília ASSUNTO: Previdência privada (4805) CUMPRIMENTO DE SENTENÇA (156) PROCESSO: 0737180-68.2022.8.07.0001 EXEQUENTE: LIGIA PEREIRA FRANCOMANO, LOGUERCIO, BEIRO E SURIAN SOCIEDADE DE ADVOGADOS. EXECUTADO: FUNDACAO DOS ECONOMIARIOS FEDERAIS FUNCEF Decisão Interlocutória Cuida-se de cumprimento de sentença promovido por LIGIA PEREIRA FRANCOMANO em face da FUNDAÇÃO DOS ECONOMIÁRIOS FEDERAIS – FUNCEF. Por meio da decisão de ID 286840104, foi rejeitada a impugnação ao cumprimento de sentença (ID 280307013) e homologados os cálculos da exequente (ID 273259039), sem a dedução da taxa administrativa e das contribuições extraordinárias. Os embargos de declaração opostos pela executada (ID 288358458) foram rejeitados pela decisão de ID 292056384. A executada informou a interposição de agravo de instrumento (autos nº 0749535-74.2026.8.07.0000), juntando o comprovante de protocolo (IDs 295060312 e 295060313). Requer, em juízo de retratação, a reforma da decisão para que sejam abatidas a taxa administrativa e as contribuições extraordinárias. Subsidiariamente, requer a suspensão do feito até o julgamento do recurso. Sobreveio a decisão da Relatora que indeferiu o pedido de efeito suspensivo e recebeu o recurso apenas no efeito devolutivo (ID 295911387, comunicada pelo ofício de ID 295911386). É o relatório do necessário. DECIDO. Não vislumbro razões para o exercício do juízo de retratação (CPC, art. 1.018, § 1º). A executada reitera, em essência, os argumentos já deduzidos na impugnação e nos embargos de declaração, todos devidamente enfrentados. O título executivo judicial (acórdão de ID 268598232) determinou a revisão da suplementação de aposentadoria à razão de 86% da diferença entre o salário de benefício do INSS e o valor do benefício previdenciário, bem como o pagamento das diferenças vencidas, observada a prescrição quinquenal, com correção pelo INPC e juros de 1% ao mês a contar da citação. Nada dispôs sobre a dedução da taxa administrativa (art. 109 do regulamento do plano) ou das contribuições extraordinárias (art. 117). A pretensão de inseri-las somente nesta fase importa modificação dos limites objetivos do título, vedada pelos arts. 502, 507 e 508 do CPC. Esse é o entendimento que a própria Relatora, em cognição sumária, reconheceu ao apontar a ausência de probabilidade do direito, com apoio em precedentes da 5ª Turma Cível deste Tribunal (Acórdãos 2098218 e 2033555, citados no ID 295911387). Assim, mantenho a decisão agravada (ID 286840104), integrada pela decisão de ID 292056384, por seus próprios fundamentos. Indefiro o pedido subsidiário de suspensão do feito. O agravo de instrumento não impede a eficácia da decisão recorrida, salvo atribuição de efeito suspensivo pelo Relator (CPC, arts. 995 e 1.019, I), que foi expressamente indeferida (ID 295911387). A impugnação ao cumprimento de sentença, por sua vez, também não gera suspensão automática (CPC, art. 525, § 6º), conforme já assentado na decisão de ID 278590734. Não há risco de atos irreversíveis ou de decisões conflitantes, pois o levantamento do saldo de R$ 8.968,88 permanece condicionado à preclusão da decisão agravada, como destacou a Relatora. Nesse sentido, o saldo de R$ 8.968,88 deve permanecer em conta judicial. O alvará será expedido somente após a preclusão da decisão de ID 286840104, que, em razão do agravo interposto, ocorrerá apenas após o julgamento definitivo do recurso. Aguarde-se a comunicação do Tribunal. Prossiga-se o cumprimento de sentença quanto ao saldo remanescente do débito homologado. Esse saldo corresponde à diferença entre o valor total de R$ 135.497,02, apurado em 04/2026 (ID 273259039), e o depósito de R$ 108.968,88 (IDs 277927875 e 277927877), ou seja, R$ 26.528,14, a ser atualizado. Intime-se a executada, na pessoa de seu advogado, para depositar o valor em 15 (quinze) dias. Eventual levantamento observará a mesma condição acima, isto é, a preclusão da decisão agravada. Não havendo pagamento, intime-se a exequente para apresentar planilha atualizada, com os acréscimos do art. 523, §§ 1º e 2º, do CPC, prosseguindo-se na forma da decisão de ID 274707280. Intimem-se. Cumpra-se. GABRIELA JARDON GUIMARÃES DE FARIA Juíza de Direito * documento datado e assinado eletronicamente",
+      "numero_processo": "07371806820228070001",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110618212362600000269263251",
+      "tipoDocumento": "Decisão",
+      "nomeClasse": "CUMPRIMENTO DE SENTENçA",
+      "codigoClasse": "156",
+      "numeroComunicacao": 14,
+      "ativo": true,
+      "hash": "zLy1D82wNRy9CKHnTkg4aoR5eBjo9g",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0737180-68.2022.8.07.0001",
+      "destinatarios": [
+        {
+          "nome": "FUNDACAO DOS ECONOMIARIOS FEDERAIS FUNCEF",
+          "polo": "P",
+          "comunicacao_id": 780599261
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1474009463,
+          "comunicacao_id": 780599261,
+          "advogado_id": 2255587,
+          "created_at": "2026-11-09 04:58:50",
+          "updated_at": "2026-11-09 04:58:50",
+          "advogado": {
+            "id": 2255587,
+            "nome": "LUCIANO AUGUSTO TASINAFO RODRIGUES LOURO",
+            "numero_oab": "215839",
+            "uf_oab": "SP"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780599262,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "6ª Vara Cível de Brasília",
+      "idOrgao": 42355,
+      "texto": "PODER JUDICIÁRIO DA UNIÃO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS 6ª Vara Cível de Brasília ASSUNTO: Indenização por Dano Moral (10433) PROCEDIMENTO COMUM CÍVEL (7) PROCESSO: 0756620-45.2025.8.07.0001 AUTOR: RENATO BIANCHI CAMPOS REU: CONDOMINIO BOSQUES DOS IPES Despacho Antes de decidir os embargos de declaração opostos pelas partes, dê-se vista ao autor acerca da documentação acostada pela parte ré por meio da petição ID 295544567, no prazo de 5 (cinco) dias. Após, conclusos. GABRIELA JARDON GUIMARÃES DE FARIA Juíza de Direito * documento datado e assinado eletronicamente",
+      "numero_processo": "07566204520258070001",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110618212352500000269259173",
+      "tipoDocumento": "Despacho",
+      "nomeClasse": "PROCEDIMENTO COMUM CíVEL",
+      "codigoClasse": "7",
+      "numeroComunicacao": 15,
+      "ativo": true,
+      "hash": "vEkj97AdKYWGCMhQTOexAGYeLPQ1Gg",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0756620-45.2025.8.07.0001",
+      "destinatarios": [
+        {
+          "nome": "RENATO BIANCHI CAMPOS",
+          "polo": "A",
+          "comunicacao_id": 780599262
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1474009464,
+          "comunicacao_id": 780599262,
+          "advogado_id": 1131167,
+          "created_at": "2026-11-09 04:58:51",
+          "updated_at": "2026-11-09 04:58:51",
+          "advogado": {
+            "id": 1131167,
+            "nome": "WELLIBIA REGIA TAGUATINGA DE ALMEIDA",
+            "numero_oab": "28787A",
+            "uf_oab": "DF"
+          }
+        }
+      ]
+    },
+    {
+      "id": 780599263,
+      "data_disponibilizacao": "2026-11-10",
+      "siglaTribunal": "TJDFT",
+      "tipoComunicacao": "Intimação",
+      "nomeOrgao": "6ª Vara Cível de Brasília",
+      "idOrgao": 42355,
+      "texto": "Número do processo: 0753041-55.2026.8.07.0001 Classe judicial: PROCEDIMENTO COMUM CÍVEL (7) AUTOR: CARLA KARINE MESQUITA GONCALVES REQUERIDO: ASSOCIACAO DE APOIO AOS PROPRIETARIOS DE VEICULOS DO ESTADO DE GOIAS DECISÃO INTERLOCUTÓRIA Recebo a presente demanda para conhecimento e julgamento. Deixo de designar a audiência de conciliação e mediação prevista pelo art. 334 do CPC neste momento, podendo a mesma, a depender da efetivação da citação da parte requerida e teor de eventual contestação, ser designada após a oferta desta. CITE-SE a parte ré a apresentar contestação em 15 dias, sob pena de revelia, observada a regra do art. 231, I, do CPC. Frustrada a diligência de citação da parte ré, à Secretaria para que busque junto aos sistemas informatizados a que tem acesso outro(s) endereço(s) da parte requerida(s), aditando o mandado de citação com todos os endereços porventura encontrados nos referidos sistemas. Defiro desde já a expedição de carta precatória de citação, se for o caso. Frustrada a diligência novamente, certifique-se, ficando desde já deferida a citação por edital (com prazo de 20 dias), condicionada a pedido expresso da parte autora, no prazo de 5 dias, a contar da intimação da certidão de frustração da última diligência de citação, bem como à comprovação do esgotamento dos meios, mediante indicação expressa das diligências infrutíferas empreendidas nos autos. Havendo a citação por edital e não apresentada resposta, à Curadoria Especial. Não vindo pedido de citação por edital da parte autora no prazo acima estipulado, conclusos para extinção. GABRIELA JARDON GUIMARAES DE FARIA Juíza de Direito",
+      "numero_processo": "07530415520268070001",
+      "meio": "D",
+      "link": "https://pje.tjdft.jus.br/pje/Processo/ConsultaDocumento/listView.seam?x=26110618212383100000269267516",
+      "tipoDocumento": "Decisão",
+      "nomeClasse": "PROCEDIMENTO COMUM CíVEL",
+      "codigoClasse": "7",
+      "numeroComunicacao": 16,
+      "ativo": true,
+      "hash": "7PDbmx4M3ZqdCBCyTJ1jB26gozp85B",
+      "status": "P",
+      "motivo_cancelamento": null,
+      "data_cancelamento": null,
+      "datadisponibilizacao": "10/11/2026",
+      "dataenvio": "09/11/2026",
+      "meiocompleto": "Diário de Justiça Eletrônico Nacional",
+      "numeroprocessocommascara": "0753041-55.2026.8.07.0001",
+      "destinatarios": [
+        {
+          "nome": "CARLA KARINE MESQUITA GONCALVES",
+          "polo": "A",
+          "comunicacao_id": 780599263
+        }
+      ],
+      "destinatarioadvogados": [
+        {
+          "id": 1474009466,
+          "comunicacao_id": 780599263,
+          "advogado_id": 1685412,
+          "created_at": "2026-11-09 04:58:51",
+          "updated_at": "2026-11-09 04:58:51",
+          "advogado": {
+            "id": 1685412,
+            "nome": "DIEGO JAYME BUCAR NUNES GUIMARAES",
+            "numero_oab": "43710",
+            "uf_oab": "DF"
+          }
+        },
+        {
+          "id": 1474009465,
+          "comunicacao_id": 780599263,
+          "advogado_id": 3004741,
+          "created_at": "2026-11-09 04:58:51",
+          "updated_at": "2026-11-09 04:58:51",
+          "advogado": {
+            "id": 3004741,
+            "nome": "RENATO MOREIRA SILVA",
+            "numero_oab": "33483",
+            "uf_oab": "DF"
+          }
+        }
+      ]
+    }
+  ]
+}
